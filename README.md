@@ -5,7 +5,7 @@
 ## Открыть
 
 - Локально: запустите любой локальный HTTP-сервер из этой папки и откройте `index.html` через `localhost`.
-- GitHub Pages: после включения Pages приложение будет доступно в корне сайта репозитория.
+- GitHub Pages: https://kasper215.github.io/cinepulse-mobilekit/
 
 ## Страницы
 
